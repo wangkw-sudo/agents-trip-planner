@@ -6,6 +6,8 @@ RESTful_API详解.md
 后端核心学习清单.md
 面试问题集.md
 项目学习指南.md
+endpoint_overhead.png
+endpoint_overhead.pdf
 
 # 忽略Python缓存文件和虚拟环境
 __pycache__/
